@@ -1,4 +1,4 @@
-##Gings-Server API DOCUMENT
+## Gings-Server API DOCUMENT
 
 #### BASE URL : 52.78.243.92:8080
 
