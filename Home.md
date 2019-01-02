@@ -14,3 +14,4 @@
 ---
 #### 보드
 [보드 조회](https://github.com/seunghx/Gings-Server/wiki/%EB%B3%B4%EB%93%9C-%EC%A1%B0%ED%9A%8C)
+[보드 작성](https://github.com/seunghx/Gings-Server/wiki/%EB%B3%B4%EB%93%9C-%EC%9E%91%EC%84%B1)
