@@ -28,3 +28,5 @@
 [회원 정보 조회](https://github.com/seunghx/Gings-Server/wiki/%ED%9A%8C%EC%9B%90-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
 
 [회원 자기소개 글 조회](https://github.com/seunghx/Gings-Server/wiki/%ED%9A%8C%EC%9B%90-%EC%9E%90%EA%B8%B0%EC%86%8C%EA%B0%9C-%EA%B8%80-%EC%A1%B0%ED%9A%8C)
+
+[회원 게스트 보드 조회](https://github.com/seunghx/Gings-Server/wiki/%ED%9A%8C%EC%9B%90-%EA%B2%8C%EC%8A%A4%ED%8A%B8-%EB%B3%B4%EB%93%9C-%EC%A1%B0%ED%9A%8C)
