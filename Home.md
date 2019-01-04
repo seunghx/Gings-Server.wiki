@@ -36,6 +36,7 @@
 [회원 활동 보드 조회](https://github.com/seunghx/Gings-Server/wiki/%ED%9A%8C%EC%9B%90-%ED%99%9C%EB%8F%99-%EB%B3%B4%EB%93%9C-%EC%A1%B0%ED%9A%8C)
 
 [설정 자기소개 수정 조회](https://github.com/seunghx/Gings-Server/wiki/%EC%84%A4%EC%A0%95-%EC%9E%90%EA%B8%B0%EC%86%8C%EA%B0%9C-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0-%EC%A1%B0%ED%9A%8C)
+
 ---
 ####라운지
 [클럽 조회](https://github.com/seunghx/Gings-Server/wiki/클럽-조회)
