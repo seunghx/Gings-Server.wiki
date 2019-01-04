@@ -43,6 +43,18 @@
 
 [타인의 마이페이지 회원 활동 보드 조회](https://github.com/seunghx/Gings-Server/wiki/%ED%83%80%EC%9D%B8%EC%9D%98-%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%ED%9A%8C%EC%9B%90-%ED%99%9C%EB%8F%99-%EB%B3%B4%EB%93%9C-%EC%A1%B0%ED%9A%8C)
 
+#### 설정
+[자기소개 조회](https://github.com/seunghx/Gings-Server/wiki/%EC%84%A4%EC%A0%95---%EC%9E%90%EA%B8%B0%EC%86%8C%EA%B0%9C-%EC%A1%B0%ED%9A%8C)
+
+[자기소개 저장](https://github.com/seunghx/Gings-Server/wiki/%EC%84%A4%EC%A0%95---%EC%9E%90%EA%B8%B0%EC%86%8C%EA%B0%9C--%EC%B5%9C%EC%B4%88-%EC%A0%80%EC%9E%A5)
+
+[자기소개 수정]()
+
+[프로필 사진 조회]()
+
+[프로필 사진 수정]()
+
+
 ---
 #### 라운지
 [클럽 조회](https://github.com/seunghx/Gings-Server/wiki/클럽-조회)
