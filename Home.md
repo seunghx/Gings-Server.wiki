@@ -23,6 +23,8 @@
 
 [리보드 추천](https://github.com/seunghx/Gings-Server/wiki/%EB%A6%AC%EB%B3%B4%EB%93%9C-%EC%B6%94%EC%B2%9C)
 
+[보드 수정] (https://github.com/seunghx/Gings-Server/wiki/%EB%B3%B4%EB%93%9C-%EC%88%98%EC%A0%95)
+
 ---
 #### 마이페이지
 [자신의 마이페이지 회원 정보 조회](https://github.com/seunghx/Gings-Server/wiki/%EC%9E%90%EC%8B%A0%EC%9D%98-%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%ED%9A%8C%EC%9B%90-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
