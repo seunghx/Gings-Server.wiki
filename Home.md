@@ -5,5 +5,5 @@
 #### [유저 API](https://github.com/seunghx/Gings-Server/wiki/User)
 #### [보드 API](https://github.com/seunghx/Gings-Server/wiki/Board)
 #### [라운지 API](https://github.com/seunghx/Gings-Server/wiki/Lounge)
-#### [사전 정의 코드](https://github.com/seunghx/Gings-Server/wiki/%EC%82%AC%EC%A0%84-%EC%A0%95%EC%9D%98-%EC%82%AC%ED%95%AD)
+#### [사전 정의 사항](https://github.com/seunghx/Gings-Server/wiki/%EC%82%AC%EC%A0%84-%EC%A0%95%EC%9D%98-%EC%82%AC%ED%95%AD)
 ---
