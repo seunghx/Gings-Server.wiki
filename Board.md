@@ -17,4 +17,6 @@
 
 [리보드 삭제](https://github.com/seunghx/Gings-Server/wiki/%EB%A6%AC%EB%B3%B4%EB%93%9C-%EC%82%AD%EC%A0%9C)
 
+[보드 검색](https://github.com/seunghx/Gings-Server/wiki/%EB%B3%B4%EB%93%9C-%EA%B2%80%EC%83%89)
+
 ---
