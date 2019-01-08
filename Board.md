@@ -21,4 +21,6 @@
 
 [보드 검색(추천순)](https://github.com/seunghx/Gings-Server/wiki/%EB%B3%B4%EB%93%9C-%EA%B2%80%EC%83%89(%EC%B6%94%EC%B2%9C%EC%88%9C))
 
+[카테고리별 보드 검색(최신순)](https://github.com/seunghx/Gings-Server/wiki/%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC%EB%B3%84-%EB%B3%B4%EB%93%9C-%EA%B2%80%EC%83%89(%EC%B5%9C%EC%8B%A0%EC%88%9C))
+
 ---
