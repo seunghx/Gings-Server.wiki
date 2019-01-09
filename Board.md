@@ -6,6 +6,8 @@
 
 [보드 추천](https://github.com/seunghx/Gings-Server/wiki/%EB%B3%B4%EB%93%9C-%EC%B6%94%EC%B2%9C)
 
+[보드 가리기](https://github.com/seunghx/Gings-Server/wiki/%EB%B3%B4%EB%93%9C-%EA%B0%80%EB%A6%AC%EA%B8%B0)
+
 [보드 공유](https://github.com/seunghx/Gings-Server/wiki/%EB%B3%B4%EB%93%9C-%EA%B3%B5%EC%9C%A0)
 
 [보드 수정](https://github.com/seunghx/Gings-Server/wiki/%EB%B3%B4%EB%93%9C-%EC%88%98%EC%A0%95)
