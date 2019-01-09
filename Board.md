@@ -1,4 +1,5 @@
 ## 보드
+#### 보드
 [보드 조회](https://github.com/seunghx/Gings-Server/wiki/%EB%B3%B4%EB%93%9C-%EC%A1%B0%ED%9A%8C)
 
 [보드 작성](https://github.com/seunghx/Gings-Server/wiki/%EB%B3%B4%EB%93%9C-%EC%9E%91%EC%84%B1)
@@ -7,15 +8,18 @@
 
 [보드 공유](https://github.com/seunghx/Gings-Server/wiki/%EB%B3%B4%EB%93%9C-%EA%B3%B5%EC%9C%A0)
 
+[보드 수정](https://github.com/seunghx/Gings-Server/wiki/%EB%B3%B4%EB%93%9C-%EC%88%98%EC%A0%95)
+
+[보드 삭제](https://github.com/seunghx/Gings-Server/wiki/%EB%B3%B4%EB%93%9C-%EC%82%AD%EC%A0%9C)
+
+
+#### 리보드
+
 [리보드 작성](https://github.com/seunghx/Gings-Server/wiki/%EB%A6%AC%EB%B3%B4%EB%93%9C-%EC%9E%91%EC%84%B1)
 
 [리보드 추천](https://github.com/seunghx/Gings-Server/wiki/%EB%A6%AC%EB%B3%B4%EB%93%9C-%EC%B6%94%EC%B2%9C)
 
-[보드 수정](https://github.com/seunghx/Gings-Server/wiki/%EB%B3%B4%EB%93%9C-%EC%88%98%EC%A0%95)
-
 [리보드 수정](https://github.com/seunghx/Gings-Server/wiki/%EB%A6%AC%EB%B3%B4%EB%93%9C-%EC%88%98%EC%A0%95)
-
-[보드 삭제](https://github.com/seunghx/Gings-Server/wiki/%EB%B3%B4%EB%93%9C-%EC%82%AD%EC%A0%9C)
 
 [리보드 삭제](https://github.com/seunghx/Gings-Server/wiki/%EB%A6%AC%EB%B3%B4%EB%93%9C-%EC%82%AD%EC%A0%9C)
 
