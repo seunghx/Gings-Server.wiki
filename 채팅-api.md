@@ -11,9 +11,11 @@
 
 ####
 요청 STOMP header
+
 |||
 |----|----|
-|Authorization|Bearer <token>|
+|Authorization|JWT token|
+
 ---
 ### 채팅방 외 클라이언트 요청
 
