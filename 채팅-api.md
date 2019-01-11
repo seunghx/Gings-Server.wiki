@@ -17,7 +17,7 @@
 
 ---
 ### 채팅방 외 클라이언트 요청
-[채팅 관련 공지 채널 구독]()
+[채팅 관련 공지 채널 구독](https://github.com/seunghx/Gings-Server/wiki/%EC%B1%84%ED%8C%85-%EA%B3%B5%EC%A7%80-%EC%B1%84%EB%84%90-%EA%B5%AC%EB%8F%85)
 [채팅방 생성](https://github.com/seunghx/Gings-Server/wiki/%EC%B1%84%ED%8C%85%EB%B0%A9-%EC%83%9D%EC%84%B1)
 
 [채팅방 구독(입장)](https://github.com/seunghx/Gings-Server/wiki/%EC%B1%84%ED%8C%85%EB%B0%A9-%EA%B5%AC%EB%8F%85(%EC%9E%85%EC%9E%A5))
