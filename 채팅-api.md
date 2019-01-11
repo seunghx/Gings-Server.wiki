@@ -1,10 +1,13 @@
 ## 채팅
+|프로토콜|ws|
+|----|----|
 
 ---
+
 ### STOMP connect 요청 
 |엔드포인트|설명|
 | ------------ | ------------------ |
-| ws:BASEURL/connect | Stomp connect end point |
+| /connect | Stomp connect end point |
 
 #### 요청 STOMP header
 
