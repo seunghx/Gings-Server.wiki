@@ -9,8 +9,7 @@
 | ------------ | ------------------ |
 | /connect | Stomp connect end point |
 
-####
-요청 STOMP header
+#### 요청 STOMP header
 
 |||
 |----|----|
