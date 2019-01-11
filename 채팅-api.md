@@ -5,13 +5,13 @@
 
 ---
 ### STOMP connect 요청 
-|||
+|엔드포인트|설명|
 | ------------ | ------------------ |
 | /connect | Stomp connect end point |
 
 #### 요청 STOMP header
 
-|||
+|헤더명|값 설명|
 |----|----|
 |Authorization|JWT token|
 
