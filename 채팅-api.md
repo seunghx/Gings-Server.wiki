@@ -19,7 +19,9 @@
 ### 채팅방 외 클라이언트 요청
 
 [채팅방 생성](https://github.com/seunghx/Gings-Server/wiki/%EC%B1%84%ED%8C%85%EB%B0%A9-%EC%83%9D%EC%84%B1)
+
 [채팅방 구독(입장)]()
+
 [리프레시 요청]()
 
 ---
