@@ -9,4 +9,5 @@
 #### [라운지 API](https://github.com/seunghx/Gings-Server/wiki/Lounge)
 #### [디렉토리 API](https://github.com/seunghx/Gings-Server/wiki/%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC)
 #### [채팅 API](https://github.com/seunghx/Gings-Server/wiki/%EC%B1%84%ED%8C%85-api)
+#### [알림 API]()
 ---
