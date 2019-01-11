@@ -23,7 +23,7 @@
 
 [채팅방 구독(입장)](https://github.com/seunghx/Gings-Server/wiki/%EC%B1%84%ED%8C%85%EB%B0%A9-%EA%B5%AC%EB%8F%85(%EC%9E%85%EC%9E%A5))
 
-[리프레시 요청]()
+[리프레시 요청](https://github.com/seunghx/Gings-Server/wiki/%EC%B1%84%ED%8C%85%EB%B0%A9-%EB%AA%A9%EB%A1%9D-%EB%B0%8F-%EC%83%81%ED%83%9C-%EB%A6%AC%ED%94%84%EB%A0%88%EC%8B%9C-%EC%9A%94%EC%B2%AD)
 
 ---
 
