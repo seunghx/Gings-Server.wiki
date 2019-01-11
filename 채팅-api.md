@@ -30,5 +30,6 @@
 ### 채팅방 내 클라이언트 요청
 
 [채팅방에 메세지 보내기](https://github.com/seunghx/Gings-Server/wiki/%EC%B1%84%ED%8C%85%EB%B0%A9%EC%97%90-%EB%A9%94%EC%84%B8%EC%A7%80-%EB%B3%B4%EB%82%B4%EA%B8%B0)
+
 [메세지 확인]()
 
