@@ -20,7 +20,7 @@
 
 [채팅방 생성](https://github.com/seunghx/Gings-Server/wiki/%EC%B1%84%ED%8C%85%EB%B0%A9-%EC%83%9D%EC%84%B1)
 
-[채팅방 구독(입장)]()
+[채팅방 구독(입장)](https://github.com/seunghx/Gings-Server/wiki/%EC%B1%84%ED%8C%85%EB%B0%A9-%EA%B5%AC%EB%8F%85(%EC%9E%85%EC%9E%A5))
 
 [리프레시 요청]()
 
