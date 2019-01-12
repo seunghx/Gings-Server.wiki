@@ -8,6 +8,8 @@
 
 [보드 가리기](https://github.com/seunghx/Gings-Server/wiki/%EB%B3%B4%EB%93%9C-%EA%B0%80%EB%A6%AC%EA%B8%B0)
 
+[블랙리스트 추가](https://github.com/seunghx/Gings-Server/wiki/%EB%B8%94%EB%9E%99%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%B6%94%EA%B0%80)
+
 [보드 공유](https://github.com/seunghx/Gings-Server/wiki/%EB%B3%B4%EB%93%9C-%EA%B3%B5%EC%9C%A0)
 
 [보드 수정](https://github.com/seunghx/Gings-Server/wiki/%EB%B3%B4%EB%93%9C-%EC%88%98%EC%A0%95)
