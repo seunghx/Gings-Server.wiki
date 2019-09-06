@@ -1,9 +1,8 @@
 ## Gings-Server API DOCUMENT
 
-#### BASE URL : 52.78.243.92:8080
 ---
 #### [사전 정의 사항](https://github.com/seunghx/Gings-Server/wiki/%EC%82%AC%EC%A0%84-%EC%A0%95%EC%9D%98-%EC%82%AC%ED%95%AD)
-#### BASE URL : 13.124.244.138:8080
+#### BASE URL : 52.78.243.92:8080
 ---
 #### [유저 API](https://github.com/seunghx/Gings-Server/wiki/User)
 #### [보드 API](https://github.com/seunghx/Gings-Server/wiki/Board)
