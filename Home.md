@@ -1,4 +1,4 @@
-## UniFarm-Server API DOCUMENT
+## Gings-Server API DOCUMENT
 
 #### BASE URL : 13.124.244.138:8080
 ---
